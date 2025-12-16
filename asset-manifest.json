@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/numbering-logger-v2/static/css/main.7e541fcf.css",
+    "main.js": "/numbering-logger-v2/static/js/main.97584e3b.js",
+    "static/media/yoko_b_white.png": "/numbering-logger-v2/static/media/yoko_b_white.132f31826ef815a67dc2.png",
+    "index.html": "/numbering-logger-v2/index.html",
+    "main.7e541fcf.css.map": "/numbering-logger-v2/static/css/main.7e541fcf.css.map",
+    "main.97584e3b.js.map": "/numbering-logger-v2/static/js/main.97584e3b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7e541fcf.css",
+    "static/js/main.97584e3b.js"
+  ]
+}
